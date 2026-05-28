@@ -1,7 +1,10 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use Inertia\Inertia;
 
 Route::get('/', function () {
-    return view('welcome');
+    return Inertia::render('Welcome', [
+        'message' => 'Clean installation of Laravel 12 + Inertia + Vue 3 is successful!',
+    ]);
 });
